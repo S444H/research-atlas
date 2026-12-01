@@ -1,0 +1,135 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#080f1d">
+  <title>研脉 · 学术关系图谱</title>
+  <link rel="stylesheet" href="style.css?v=e03c4ee84d">
+  <link rel="stylesheet" href="galaxy.css?v=aef9814899">
+  <script defer src="data.js?v=de2c7494a8"></script><script defer src="galaxy-art.js?v=f048d292ea"></script><script defer src="galaxy-layout.js?v=31744d7a05"></script><script defer src="galaxy-path.js?v=5bdfd12727"></script><script defer src="galaxy-gl.js?v=ce1d1170a5"></script><script defer src="galaxy.js?v=280e7ef657"></script><script defer src="profiles.js?v=078f2b1247"></script><script defer src="app.js?v=5358676c7e"></script>
+</head>
+<body>
+  <header class="topbar"><div class="top-inner">
+    <a class="brand" href="#graph" aria-label="研脉首页"><span class="brand-mark" data-icon="network"></span><span class="brand-type"><b>研脉</b><span class="wordmark">Research Atlas</span></span></a>
+    <nav aria-label="主导航"><a id="nav-graph" href="#graph"><i data-icon="orbit"></i>关系图谱</a><a id="nav-library" href="#library"><i data-icon="library"></i>论文库</a></nav>
+    <button type="button" class="btn add-top" id="open-add"><i data-icon="plus"></i>添加论文</button>
+  </div></header>
+  <main>
+    <section class="page-intro"><div><h1 id="page-title">学术关系图谱</h1><p id="page-description">以论文为线索，探索研究者之间的合作关系。</p></div>
+      <div class="metrics" id="metrics"></div>
+    </section>
+    <section id="graph-view" aria-label="关系图谱工作区">
+      <div class="workspace">
+        <article class="card map-card">
+          <div class="map-bar"><div class="map-location"><button type="button" id="back-overview" hidden>返回银河系</button><h2 id="map-heading" tabindex="-1">具身智能银河系</h2></div><div class="map-tools">
+            <div class="search-wrap"><i data-icon="search"></i><input id="search" type="search" autocomplete="off" aria-label="搜索论文或作者" aria-controls="search-results" placeholder="论文或作者"><kbd>/</kbd><div id="search-results" class="results" role="region" aria-label="搜索结果" hidden></div></div>
+            <button type="button" class="icon-button fullscreen" id="expand" aria-label="展开图谱" title="展开图谱"><i data-icon="expand"></i></button>
+          </div></div>
+          <section id="galaxy" aria-label="交互式三维星图" hidden>
+            <div class="sky-toolbar">
+              <div class="sky-presets" role="group" aria-label="星图外观"><button type="button" data-sky="nebula" aria-pressed="true"><span aria-hidden="true">✧</span> 星云</button><button type="button" data-sky="field" aria-pressed="false"><span aria-hidden="true">◌</span> 深空</button><button type="button" data-sky="photo" aria-pressed="false"><span aria-hidden="true">◉</span> 影像</button></div>
+              <div class="sky-layouts" role="group" aria-label="星图布局透镜"><button type="button" data-layout="rings" aria-pressed="true"><i data-icon="rings"></i>年轮</button><button type="button" data-layout="cluster" aria-pressed="false"><i data-icon="cluster"></i>星云</button><button type="button" data-layout="tower" aria-pressed="false"><i data-icon="tower"></i>时间塔</button></div>
+              <div class="sky-system-modes" role="group" aria-label="恒星系统航行模式" hidden><button type="button" data-system-mode="helical" aria-pressed="true"><i data-icon="orbit"></i>螺旋航行</button><button type="button" data-system-mode="classic" aria-pressed="false"><i data-icon="rings"></i>经典星轨</button></div>
+              <div class="sky-explore"><button type="button" id="gravity-grid-toggle" aria-pressed="true"><i data-icon="grid"></i>引力网格</button><button type="button" id="tour-toggle" aria-controls="path-panel" aria-expanded="false"><i data-icon="orbit"></i>巡览</button><button type="button" id="path-toggle" aria-controls="path-panel" aria-expanded="false"><i data-icon="link"></i>关系寻径</button></div>
+            </div>
+            <section id="path-panel" aria-label="查找论文间的最短共同作者路径" hidden>
+              <div class="path-inputs"><label>起点<select id="path-start"></select></label><span aria-hidden="true">↔</span><label>终点<select id="path-end"></select></label></div>
+              <div class="path-steps"><span id="path-status" role="status"></span><div id="path-navigation" hidden><button type="button" id="path-play" hidden>播放</button><button type="button" id="path-prev" aria-label="上一段关系">‹</button><button type="button" id="path-evidence">核对署名</button><button type="button" id="path-next" aria-label="下一段关系">›</button></div></div>
+            </section>
+            <div class="galaxy-stage" tabindex="0" role="group" aria-label="星图画布，使用方向键旋转，加减键缩放，Home 键复位">
+              <div class="sky-backdrop" aria-hidden="true"></div>
+              <canvas aria-hidden="true"></canvas><svg class="galaxy-edge-targets" role="group" aria-label="论文间的共同作者关系"></svg><div class="galaxy-guides" aria-hidden="true"></div><div class="galaxy-links"></div><div class="galaxy-nodes"></div>
+              <div class="galaxy-caption"><span class="galaxy-key-dot"></span><span id="galaxy-legend"></span><span id="galaxy-inspect" hidden></span></div>
+              <button type="button" class="coauthor-card" tabindex="-1" hidden>
+                <span class="coauthor-heading"><span><strong class="coauthor-count"></strong> 位共同作者</span><span class="coauthor-action">核对署名 <span aria-hidden="true">›</span></span></span>
+                <span class="coauthor-pair"><span class="coauthor-left"></span><span aria-hidden="true">↔</span><span class="coauthor-right"></span></span>
+                <span class="coauthor-names" id="edge-author-names"></span>
+              </button>
+              <div class="gravity-legend" aria-label="论文引力关系图例" hidden></div>
+              <div class="galaxy-controls" role="group" aria-label="星图相机">
+                <button type="button" data-camera="orbit" aria-pressed="true">自动旋转</button>
+                <button type="button" data-camera="out" aria-label="缩小星图">−</button><button type="button" data-camera="in" aria-label="放大星图">+</button><button type="button" data-camera="reset">复位</button>
+              </div>
+            </div>
+            <div class="galaxy-foot"><span id="galaxy-hint"><span class="mouse-hint">拖动旋转 · Shift 拖动平移 · 滚轮缩放</span><span class="touch-hint">单指旋转 · 双指平移或缩放</span></span><div id="galaxy-actions"></div><details class="sky-source"><summary>星空影像</summary><a class="sky-credit" target="_blank" rel="noopener noreferrer"></a></details></div>
+          </section>
+          <p id="sky-unavailable" hidden>当前浏览器无法绘制星图。可从研究者目录或<a href="#library">论文库</a>继续浏览。</p>
+          <section id="paper-peers" aria-label="与其他论文的共同作者" hidden></section>
+        </article>
+        <aside class="card profile-card" id="profile" aria-label="研究者档案"></aside>
+      </div>
+      <section class="related"><div class="section-top"><h2>图谱中的论文 <small id="paper-count"></small></h2><a class="text-link" href="#library">查看论文库 <i data-icon="library"></i></a></div><div id="paper-list"></div></section>
+    </section>
+    <section id="library-view" hidden>
+      <div class="section-top">
+        <h2>全部论文 <small id="library-count"></small></h2>
+        <div class="library-actions">
+          <button type="button" id="import" class="btn btn-outline-secondary btn-sm"><i data-icon="upload"></i>导入备份</button>
+          <input type="file" id="import-file" accept=".json,application/json" hidden>
+          <button type="button" id="export" class="btn btn-outline-secondary btn-sm"><i data-icon="download"></i>导出备份</button>
+          <button type="button" id="reset-local" class="btn btn-danger-outline btn-sm" hidden><i data-icon="reset"></i>清除本地修改</button>
+        </div>
+      </div>
+      <div id="library-list"></div>
+    </section>
+  </main>
+  <dialog id="paper-dialog" aria-labelledby="dialog-title">
+    <form id="paper-form">
+      <div class="dialog-heading"><h2 id="dialog-title">添加论文</h2><button class="icon-button" type="button" data-close aria-label="关闭"><i data-icon="close"></i></button></div>
+      <div class="form-body">
+        <label>论文标题<input class="form-control" name="title" maxlength="350" required placeholder="输入论文完整标题"></label>
+        <label>英文原标题 <small>选填</small><input class="form-control" name="original" maxlength="350" placeholder="Original English title"></label>
+        <div class="form-row">
+          <label>图谱简称<input class="form-control" name="short" maxlength="32" required placeholder="如 PINT"></label>
+          <label>年份<input class="form-control" name="year" type="number" min="1000" max="9999" required></label>
+        </div>
+        <div class="form-row-equal">
+          <label>发表场所 <small>选填</small><input class="form-control" name="venue" maxlength="80" placeholder="如 arXiv、NeurIPS 2026"></label>
+          <label>论文链接 <small>选填</small><input class="form-control" name="url" type="url" placeholder="https://"></label>
+        </div>
+        <label>项目主页 <small>选填</small><input class="form-control" name="project" type="url" placeholder="https://"></label>
+        <label>作者 <small>每行一位，按论文署名顺序</small><textarea class="form-control" name="authors" required rows="3" maxlength="20000" placeholder="输入作者姓名，或点选已有研究者"></textarea></label>
+        <div id="existing" class="existing"></div>
+        <fieldset id="roles-field" hidden><legend>署名角色 <small>未勾选将标为合著作者</small></legend><div id="role-options" class="role-matrix"></div></fieldset>
+        <fieldset><legend>论文区域颜色</legend><div id="colors"></div></fieldset>
+        <p class="form-error" id="form-error" role="alert"></p>
+      </div>
+      <div class="form-footer"><span>保存在当前浏览器</span><button class="btn btn-danger-outline" type="button" id="delete-paper" hidden>删除论文</button><button class="btn btn-outline-secondary" type="button" data-close>取消</button><button class="btn btn-primary" id="paper-submit" type="submit">加入图谱</button></div>
+    </form>
+  </dialog>
+  <dialog id="profile-dialog" aria-labelledby="profile-edit-title">
+    <form id="profile-form">
+      <div class="dialog-heading"><div><h2 id="profile-edit-title">编辑研究者档案</h2><small id="edit-byline"></small></div><button type="button" class="icon-button" data-profile-close aria-label="关闭编辑"><i data-icon="close"></i></button></div>
+      <div class="form-body">
+        <div class="profile-fields">
+          <label>中文姓名<input name="chineseName" class="form-control" maxlength="120"></label>
+          <label>英文姓名<input name="latin" class="form-control" maxlength="160"></label>
+        </div>
+        <label>中文名状态<select name="nameStatus" class="form-control"><option value="pending">待核实</option><option value="verified">已核实</option><option value="international">外文原名署名</option></select></label>
+        <p id="name-status-hint" class="field-hint" role="status" hidden></p>
+        <fieldset><legend>姓名依据</legend><div id="edit-name-sources"></div><button class="link-add" type="button" data-add-link="edit-name-sources">＋ 添加姓名来源</button></fieldset>
+        <label>个人机构 <small>每行一家</small><textarea name="affiliations" class="form-control" rows="2"></textarea></label>
+        <label>研究简介<textarea name="bio" class="form-control" rows="3"></textarea></label>
+        <fieldset><legend>主页与资料链接</legend><div id="edit-profile-links"></div><button class="link-add" type="button" data-add-link="edit-profile-links">＋ 添加资料链接</button></fieldset>
+        <p id="profile-error" class="form-error" role="alert"></p>
+      </div>
+      <div class="form-footer"><span>保存在当前浏览器</span><button type="button" class="btn btn-outline-secondary" data-profile-close>取消</button><button type="submit" class="btn btn-primary">保存</button></div>
+    </form>
+  </dialog>
+  <dialog id="relation-dialog" aria-labelledby="relation-title">
+    <div class="dialog-heading"><h2 id="relation-title"></h2><button type="button" id="relation-close" class="icon-button" aria-label="关闭关系详情"><i data-icon="close"></i></button></div>
+    <div class="relation-body"><p id="relation-authors"></p><ul id="relation-papers"></ul></div>
+  </dialog>
+  <dialog id="compare-dialog" aria-labelledby="compare-title">
+    <div class="dialog-heading"><h2 id="compare-title">共同作者对比</h2><button type="button" id="compare-close" class="icon-button" aria-label="关闭共同作者对比"><i data-icon="close"></i></button></div>
+    <div id="compare-body"></div>
+  </dialog>
+  <dialog id="confirm-dialog" aria-labelledby="confirm-title">
+    <div class="dialog-heading"><h2 id="confirm-title">确认操作</h2><button type="button" id="confirm-close" class="icon-button" aria-label="关闭确认"><i data-icon="close"></i></button></div>
+    <div class="confirm-body"><p id="confirm-message"></p></div>
+    <div class="form-footer"><span id="confirm-note"></span><button type="button" class="btn btn-outline-secondary" id="confirm-cancel">取消</button><button type="button" class="btn btn-primary" id="confirm-ok">确认</button></div>
+  </dialog>
+  <div class="toast" id="toast" role="status" hidden></div>
+</body>
+</html>
