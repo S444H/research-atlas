@@ -4,3 +4,9 @@ qa-out/
 *.tmp
 .DS_Store
 Thumbs.db
+
+# Local AI workflow & personal workspace notes (kept locally, not published)
+AGENTS.md
+HANDOFF.md
+预存点
+
