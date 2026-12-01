@@ -3,10 +3,11 @@ window.ATLAS_SEED = {
   nameAudit: {
     reviewedByDate:{
       '2026-11-23':['jing','yi','chen','wu','bin-xie','tiancai-wang','chenjia-bai','xiu-li','shijun-shi','zhe-liu','zhi-hou','kai-hu','yong-liu','jiangning-zhang','qizhen-weng','weinan-zhang','chi-zhang','xuelong-li'],
-      '2026-11-24':['guo','wei-chai','xianchi-deng','yang-zhang','jiangyuan-zhao','chenyou-fan','jiayu-hu','xiu-yuan','yinan-chen','tao-zhang','fangzheng-yan','tian-li','haitong-tang','sen-fu','xuaner-wu'],
-      '2026-11-25':['luoyang-sun','guoyang-xia','fengfa-li','lei-ren','xinyu-cui','haifeng-zhang','fangxiang-feng','kaike-zhang','kun-zhan','yan-xie','jun-wang','cheng-deng'],
-      '2026-11-26':['moo-jin-kim','karl-pertsch','siddharth-karamcheti','ted-xiao','ashwin-balakrishna','suraj-nair','rafael-rafailov','ethan-foster','grace-lam','pannag-sanketi','quan-vuong','thomas-kollar','benjamin-burchfiel','russ-tedrake','dorsa-sadigh','sergey-levine','percy-liang','chelsea-finn','kevin-black','noah-brown','danny-driess','adnan-esmail','michael-equi','niccolo-fusai','lachy-groom','karol-hausman','brian-ichter','szymon-jakubczak','tim-jones','liyiming-ke','adrian-li-bell','mohith-mothukuri','lucy-xiaoyang-shi','james-tanner','anna-walling','haohuan-wang','ury-zhilinsky','kyle-stachowicz','oier-mees','james-darpinian','karan-dhabalia','manuel-galliker','dibya-ghosh','devin-leblanc','allen-z-ren','laura-smith','jost-tobias-springenberg','homer-walke','lili-yu','ali-amin','raichelle-aniceto','ken-conley','grace-connors','jared-dicarlo','yunhao-fang','catherine-glossop','thomas-godden','ivan-goryachev','hunter-hancock','gashon-hussein','rowan-jen','ben-katz','chandra-kuchi','marinda-lamb','yao-lu','vishnu-mano','charvi-sharma','will-stoeckle','alex-swerdlow','marcel-torne','blake-williams','sukwon-yoo','zhiyuan-zhou','charles-xu','mustafa-shukor','dana-aubakirova','francesco-capuano','pepijn-kooijmans','steven-palma','adil-zouitine','michel-aractingi','caroline-pascal','martino-russi','andres-marafioti','simon-alibert','matthieu-cord','thomas-wolf','remi-cadene'],
-      '2026-11-30':['fan-yang','yuting-su','xiaobo-wang','yuncheng-you','fugui-fan','yuting-wu','minghui-wu','chenxu-zhao','jiahong-ning','peiguang-jing','tianyuan-yuan','zibin-dong','yicheng-liu','hang-zhao','ziang-li','dongzhou-cheng','yibin-wang','shiyue-wang','xiaoyang-xu','lingxuan-weng','juan-wang','jiaqi-wang','jialei-chen','kai-wang','kang-chen','shuaihang-chen','feng-gao','wenhao-tang','zhiyuan-li','weilin-liu','zhuyu-yao','boxun-li','yuanbo-xu','chao-yu','yihan-lin','jiawei-he','shifeng-bao','chen-zhao','yang-li','yan-wang','cheng-chi','jing-zhang','liheng-ma','rui-heng-yang','amin-soleimani-abyaneh','george-z-xue','behnam-rahmati','mateo-clemente','ziwen-hu','anlin-chen','tongtong-cao','zhanguang-zhang','yingxue-zhang','yihao-wang','pengxiang-ding','lingxiao-li','can-cui','zirui-ge','xinyang-tong','wenxuan-song','han-zhao','wei-zhao','pengxu-hou','siteng-huang','yifan-tang','wenhui-wang','ru-zhang','jianyi-liu','donglin-wang','yunfei-li','xiao-ma','jiafeng-xu','yu-cui','zhongren-cui','zhigang-han','liqun-huang','tao-kong','yuxiao-liu','hao-niu','wanli-peng','jingchao-qiao','zeyu-ren','haixin-shi','zhi-su','jiawen-tian','yuyang-xiao','shenyu-zhang','liwei-zheng','hang-li','yonghui-wu','andrew-wagenmaker','mitsuhiko-nakamoto','yunchu-zhang','seohong-park','waleed-yagoub','anusha-nagabandi','abhishek-gupta','jingwen-sun','wenyao-zhang','zekun-qi','shaojie-ren','zezhi-liu','hanxin-zhu','guangzhong-sun','xin-jin','zhibo-chen','wenli-xiao','haotian-lin','andy-peng','haoru-xue','tairan-he','yuqi-xie','fengyuan-hu','jimmy-wu','zhengyi-luo','linxi-fan','guanya-shi','yuke-zhu','haozhan-li','yuxin-zuo','jiale-yu','yuhao-zhang','zhaohui-yang','kaiyan-zhang','xuekai-zhu','yuchen-zhang','tianxing-chen','ganqu-cui','dehui-wang','dingxiang-luo','yuchen-fan','youbang-sun','jia-zeng','jiangmiao-pang','shanghang-zhang','yu-wang','yao-mu','bowen-zhou','ning-ding','jiaming-tang','yufei-sun','yilong-zhao','shang-yang','yujun-lin','zhuoyang-zhang','james-hou','zhijian-liu','song-han']
+      '2026-11-24':['guo','xianchi-deng','yang-zhang','chenyou-fan','yinan-chen','tao-zhang','fangzheng-yan','tian-li','haitong-tang','sen-fu','xuaner-wu'],
+      '2026-11-25':['fengfa-li','xinyu-cui','haifeng-zhang','fangxiang-feng','kaike-zhang','kun-zhan','yan-xie','jun-wang','cheng-deng'],
+      '2026-11-26':['moo-jin-kim','karl-pertsch','siddharth-karamcheti','ashwin-balakrishna','suraj-nair','rafael-rafailov','ethan-foster','grace-lam','pannag-sanketi','quan-vuong','thomas-kollar','benjamin-burchfiel','russ-tedrake','dorsa-sadigh','sergey-levine','chelsea-finn','kevin-black','noah-brown','danny-driess','adnan-esmail','michael-equi','niccolo-fusai','lachy-groom','karol-hausman','brian-ichter','szymon-jakubczak','tim-jones','adrian-li-bell','mohith-mothukuri','james-tanner','anna-walling','ury-zhilinsky','kyle-stachowicz','oier-mees','james-darpinian','karan-dhabalia','manuel-galliker','dibya-ghosh','devin-leblanc','laura-smith','jost-tobias-springenberg','homer-walke','ali-amin','raichelle-aniceto','ken-conley','grace-connors','jared-dicarlo','yunhao-fang','catherine-glossop','thomas-godden','ivan-goryachev','hunter-hancock','gashon-hussein','rowan-jen','ben-katz','chandra-kuchi','marinda-lamb','vishnu-mano','charvi-sharma','will-stoeckle','alex-swerdlow','marcel-torne','blake-williams','sukwon-yoo','zhiyuan-zhou','mustafa-shukor','dana-aubakirova','francesco-capuano','pepijn-kooijmans','steven-palma','adil-zouitine','michel-aractingi','caroline-pascal','martino-russi','andres-marafioti','simon-alibert','matthieu-cord','thomas-wolf','remi-cadene'],
+      '2026-11-30':['yuting-su','xiaobo-wang','yuncheng-you','fugui-fan','yuting-wu','minghui-wu','chenxu-zhao','jiahong-ning','peiguang-jing','tianyuan-yuan','zibin-dong','yicheng-liu','hang-zhao','yibin-wang','shiyue-wang','xiaoyang-xu','lingxuan-weng','juan-wang','jiaqi-wang','kai-wang','kang-chen','shuaihang-chen','feng-gao','wenhao-tang','zhiyuan-li','weilin-liu','zhuyu-yao','boxun-li','yuanbo-xu','chao-yu','shifeng-bao','chen-zhao','yang-li','yan-wang','jing-zhang','amin-soleimani-abyaneh','george-z-xue','behnam-rahmati','mateo-clemente','ziwen-hu','anlin-chen','tongtong-cao','yingxue-zhang','pengxiang-ding','lingxiao-li','can-cui','zirui-ge','xinyang-tong','han-zhao','wei-zhao','pengxu-hou','siteng-huang','yifan-tang','wenhui-wang','ru-zhang','jianyi-liu','donglin-wang','yu-cui','zhongren-cui','zhigang-han','liqun-huang','tao-kong','yuxiao-liu','hao-niu','wanli-peng','jingchao-qiao','zeyu-ren','haixin-shi','zhi-su','jiawen-tian','yuyang-xiao','shenyu-zhang','liwei-zheng','hang-li','yonghui-wu','andrew-wagenmaker','mitsuhiko-nakamoto','yunchu-zhang','seohong-park','waleed-yagoub','anusha-nagabandi','abhishek-gupta','shaojie-ren','zezhi-liu','hanxin-zhu','guangzhong-sun','xin-jin','zhibo-chen','haoru-xue','tairan-he','yuqi-xie','zhengyi-luo','linxi-fan','guanya-shi','yuke-zhu','zhaohui-yang','kaiyan-zhang','xuekai-zhu','yuchen-zhang','tianxing-chen','ganqu-cui','dehui-wang','dingxiang-luo','yuchen-fan','youbang-sun','jiangmiao-pang','shanghang-zhang','yu-wang','yao-mu','bowen-zhou','ning-ding','jiaming-tang','yilong-zhao','zhuoyang-zhang','james-hou','song-han'],
+      '2026-12-01':['wei-chai','jiangyuan-zhao','jiayu-hu','xiu-yuan','luoyang-sun','guoyang-xia','lei-ren','ted-xiao','percy-liang','liyiming-ke','lucy-xiaoyang-shi','haohuan-wang','allen-z-ren','lili-yu','yao-lu','charles-xu','fan-yang','ziang-li','dongzhou-cheng','jialei-chen','yihan-lin','jiawei-he','cheng-chi','liheng-ma','rui-heng-yang','zhanguang-zhang','yihao-wang','wenxuan-song','yunfei-li','xiao-ma','jiafeng-xu','jingwen-sun','wenyao-zhang','zekun-qi','wenli-xiao','haotian-lin','andy-peng','fengyuan-hu','jimmy-wu','haozhan-li','yuxin-zuo','jiale-yu','yuhao-zhang','jia-zeng','yufei-sun','shang-yang','yujun-lin','zhijian-liu']
     },
     sources:{
       guo:[['任务适配专利 · 郭新宇、谢斌、汪天才','https://patents.google.com/patent/CN122454312A/zh'],['PriorVLA 项目 · 三人英文署名','https://priorvla.github.io/']],
@@ -80,7 +81,12 @@ window.ATLAS_SEED = {
       'bowen-zhou':[['清华大学电子工程系教师中文主页','https://web.ee.tsinghua.edu.cn/zhoubowen/zh_CN/index.htm'],['SimpleVLA-RL 原文','https://arxiv.org/abs/2509.09674']],
       'ning-ding':[['个人双语主页','https://www.stingning.cn/'],['SimpleVLA-RL 原文','https://arxiv.org/abs/2509.09674']],
       'jiaming-tang':[['个人双语主页','https://jiamingtang.me/'],['VLASH 原文','https://arxiv.org/abs/2512.01031']],
-      'song-han':[['MIT HAN Lab 教授主页','https://hanlab.mit.edu/songhan'],['VLASH 原文','https://arxiv.org/abs/2512.01031']]
+      'song-han':[['MIT HAN Lab 教授主页','https://hanlab.mit.edu/songhan'],['VLASH 原文','https://arxiv.org/abs/2512.01031']],
+      'allen-z-ren':[['本人学术主页自述（My Chinese name is 任至意）','https://allenzren.github.io/'],['Knowledge Insulation 原文','https://arxiv.org/abs/2505.23705']],
+      'yihao-wang':[['本人学术主页（列明专利 CN114051082A 及合著者 Ruixia Jin）','https://wangyh-bupt.github.io/'],['中文专利 CN114051082A · 发明人王艺皓、靳瑞霞','https://patents.google.com/patent/CN114051082A/zh']],
+      'wenxuan-song':[['本人双语学术主页','https://songwxuan.github.io/'],['VLA-Adapter 原文','https://arxiv.org/abs/2509.09372']],
+      'haozhan-li':[['清华大学 C3I 中文成员页','https://c3i.ee.tsinghua.edu.cn/zh/people/haozhan_li/'],['清华大学 C3I 英文成员页与成果页','https://c3i.ee.tsinghua.edu.cn/people/haozhan_li/']],
+      'jiale-yu':[['清华大学 C3I 中文成员页','https://c3i.ee.tsinghua.edu.cn/zh/people/jiale_yu/'],['清华大学 C3I 英文成员页与成果页','https://c3i.ee.tsinghua.edu.cn/people/jiale_yu/']]
     }
   },
   people: [
@@ -158,10 +164,10 @@ window.ATLAS_SEED = {
     {id:'brian-ichter', name:'Brian Ichter', latin:'Brian Ichter', international:true, initials:'BI', affiliations:['Physical Intelligence'], bio:'Physical Intelligence 联合创始人（前 Google DeepMind，SayCan 核心作者），参与 π0、FAST、π0.5、Knowledge Insulation 与 π0.6*。', links:[['个人主页','https://brianichter.com/'],['π0 原文','https://arxiv.org/abs/2410.24164']]},
     {id:'szymon-jakubczak', name:'Szymon Jakubczak', latin:'Szymon Jakubczak', international:true, initials:'SJ', affiliations:['Physical Intelligence'], bio:'Physical Intelligence 系统与机器人工程师，参与 π0、π0.5 与 π0.6* 研发。', links:[['π0 原文','https://arxiv.org/abs/2410.24164']]},
     {id:'tim-jones', name:'Tim Jones', latin:'Tim Jones', international:true, initials:'TJ', affiliations:['Physical Intelligence'], bio:'Physical Intelligence 团队成员，参与 π0、π0.5 与 π0.6* 研发。', links:[['π0 原文','https://arxiv.org/abs/2410.24164']]},
-    {id:'liyiming-ke', name:'Liyiming Ke', latin:'Liyiming Ke', chineseNameUnverified:true, initials:'LK', affiliations:['Physical Intelligence'], bio:'Physical Intelligence 研究员（华盛顿大学博士），研究机器人模仿学习与在线强化学习，参与 π0、π0.5、π0.6* 及 RLT。', links:[['π0 原文','https://arxiv.org/abs/2410.24164'],['RLT 原文','https://arxiv.org/abs/2604.23073']]},
+    {id:'liyiming-ke', name:'Liyiming Ke', latin:'Liyiming Ke', chineseNameUnverified:true, initials:'LK', affiliations:['Physical Intelligence'], bio:'Physical Intelligence 研究员（华盛顿大学博士），研究机器人模仿学习与在线强化学习，参与 π0、π0.5、π0.6* 及 RLT。', links:[['GitHub 主页','https://github.com/kelym'],['π0 原文','https://arxiv.org/abs/2410.24164'],['RLT 原文','https://arxiv.org/abs/2604.23073']]},
     {id:'adrian-li-bell', name:'Adrian Li-Bell', latin:'Adrian Li-Bell', international:true, initials:'AL', affiliations:['Physical Intelligence'], bio:'Physical Intelligence 研究员，参与 π0、π0.5、Knowledge Insulation 与 π0.6* 研发。', links:[['Knowledge Insulation 原文','https://arxiv.org/abs/2505.23705']]},
     {id:'mohith-mothukuri', name:'Mohith Mothukuri', latin:'Mohith Mothukuri', international:true, initials:'MM', affiliations:['Physical Intelligence'], bio:'Physical Intelligence 团队成员，参与 π0、π0.5 与 π0.6* 研发。', links:[['π0 原文','https://arxiv.org/abs/2410.24164']]},
-    {id:'lucy-xiaoyang-shi', name:'Lucy Xiaoyang Shi', latin:'Lucy Xiaoyang Shi', chineseNameUnverified:true, initials:'LS', affiliations:['Physical Intelligence','斯坦福大学'], bio:'斯坦福大学博士生、Physical Intelligence 研究员，研究机器人灵巧操作与通用 VLA 模型，参与 π0、π0.5、Knowledge Insulation 与 π0.6*。', links:[['Knowledge Insulation 原文','https://arxiv.org/abs/2505.23705']]},
+    {id:'lucy-xiaoyang-shi', name:'Lucy Xiaoyang Shi', latin:'Lucy Xiaoyang Shi', chineseNameUnverified:true, initials:'LS', affiliations:['Physical Intelligence','斯坦福大学'], bio:'斯坦福大学博士生、Physical Intelligence 研究员，研究机器人灵巧操作与通用 VLA 模型，参与 π0、π0.5、Knowledge Insulation 与 π0.6*。', links:[['个人主页','https://lucys0.github.io/'],['Knowledge Insulation 原文','https://arxiv.org/abs/2505.23705']]},
     {id:'james-tanner', name:'James Tanner', latin:'James Tanner', international:true, initials:'JT', affiliations:['Physical Intelligence'], bio:'Physical Intelligence 团队成员，参与 π0、π0.5 与 π0.6* 研发。', links:[['π0 原文','https://arxiv.org/abs/2410.24164']]},
     {id:'anna-walling', name:'Anna Walling', latin:'Anna Walling', international:true, initials:'AW', affiliations:['Physical Intelligence'], bio:'Physical Intelligence 团队成员，参与 π0、π0.5 与 π0.6* 研发。', links:[['π0 原文','https://arxiv.org/abs/2410.24164']]},
     {id:'haohuan-wang', name:'Haohuan Wang', latin:'Haohuan Wang', chineseNameUnverified:true, initials:'HW', affiliations:['Physical Intelligence'], bio:'Physical Intelligence 研究员，参与 π0、π0.5 与 π0.6* 通用机器人模型研发。', links:[['π0 原文','https://arxiv.org/abs/2410.24164']]},
@@ -173,7 +179,7 @@ window.ATLAS_SEED = {
     {id:'manuel-galliker', name:'Manuel Y. Galliker', latin:'Manuel Y. Galliker', international:true, initials:'MG', affiliations:['Physical Intelligence'], bio:'Physical Intelligence 研究员，参与 π0.5 与实时异步执行算法 RTC 的研究。', links:[['RTC 原文','https://arxiv.org/abs/2506.07339']]},
     {id:'dibya-ghosh', name:'Dibya Ghosh', latin:'Dibya Ghosh', international:true, initials:'DG', affiliations:['Physical Intelligence'], bio:'强化学习与通用机器人策略研究者，参与 π0.5 开放世界泛化 VLA 模型研发。', links:[['π0.5 原文','https://arxiv.org/abs/2504.16054']]},
     {id:'devin-leblanc', name:'Devin LeBlanc', latin:'Devin LeBlanc', international:true, initials:'DL', affiliations:['Physical Intelligence'], bio:'Physical Intelligence 团队成员，参与 π0.5 与 π0.6* 研发。', links:[['π0.5 原文','https://arxiv.org/abs/2504.16054']]},
-    {id:'allen-z-ren', name:'Allen Z. Ren', latin:'Allen Z. Ren', chineseNameUnverified:true, initials:'AR', affiliations:['Physical Intelligence'], bio:'Physical Intelligence 研究员（普林斯顿大学博士），研究机器人不确定性感知、强化学习微调与 VLA 架构，参与 π0.5、Knowledge Insulation 与 π0.6*。', links:[['Knowledge Insulation 原文','https://arxiv.org/abs/2505.23705']]},
+    {id:'allen-z-ren', name:'任至意', latin:'Allen Z. Ren', initials:'AR', affiliations:['Physical Intelligence'], bio:'Physical Intelligence 研究员（普林斯顿大学博士），研究机器人不确定性感知、强化学习微调与 VLA 架构，参与 π0.5、Knowledge Insulation 与 π0.6*。', links:[['个人主页','https://allenzren.github.io/'],['Knowledge Insulation 原文','https://arxiv.org/abs/2505.23705']]},
     {id:'laura-smith', name:'Laura Smith', latin:'Laura Smith', international:true, initials:'LS', affiliations:['Physical Intelligence'], bio:'Physical Intelligence 研究员（加州大学伯克利分校博士），研究真实世界机器人强化学习与通用操控，参与 π0.5 与 π0.6*。', links:[['π0.5 原文','https://arxiv.org/abs/2504.16054']]},
     {id:'jost-tobias-springenberg', name:'Jost Tobias Springenberg', latin:'Jost Tobias Springenberg', international:true, initials:'JS', affiliations:['Physical Intelligence'], bio:'Physical Intelligence 研究员（前 Google DeepMind），研究深度强化学习、生成模型与 VLA 训练架构，参与 π0.5、Knowledge Insulation、π0.6* 与 RLT。', links:[['个人主页','https://aldeia.uk/'],['Knowledge Insulation 原文','https://arxiv.org/abs/2505.23705']]},
     {id:'homer-walke', name:'Homer Walke', latin:'Homer Walke', international:true, initials:'HW', affiliations:['Physical Intelligence','加州大学伯克利分校'], bio:'加州大学伯克利分校博士生、Physical Intelligence 研究员（BridgeData V2 核心作者），参与 π0.5 与 Knowledge Insulation。', links:[['Knowledge Insulation 原文','https://arxiv.org/abs/2505.23705']]},
@@ -202,7 +208,7 @@ window.ATLAS_SEED = {
     {id:'blake-williams', name:'Blake Williams', latin:'Blake Williams', international:true, initials:'BW', affiliations:['Physical Intelligence'], bio:'Physical Intelligence 团队成员，参与 π0.6* 研发。', links:[['π0.6* 原文','https://arxiv.org/abs/2511.14759']]},
     {id:'sukwon-yoo', name:'Sukwon Yoo', latin:'Sukwon Yoo', international:true, initials:'SY', affiliations:['Physical Intelligence'], bio:'Physical Intelligence 团队成员，参与 π0.6* 研发。', links:[['π0.6* 原文','https://arxiv.org/abs/2511.14759']]},
     {id:'zhiyuan-zhou', name:'Zhiyuan Zhou', latin:'Zhiyuan Zhou', chineseNameUnverified:true, initials:'ZZ', affiliations:['Physical Intelligence','加州大学伯克利分校'], bio:'加州大学伯克利分校博士生、Physical Intelligence 研究员，研究强化学习与具身决策，参与 π0.6* 研发。', links:[['π0.6* 原文','https://arxiv.org/abs/2511.14759']]},
-    {id:'charles-xu', name:'Charles Xu', latin:'Charles Xu', chineseNameUnverified:true, initials:'CX', affiliations:['Physical Intelligence','加州大学伯克利分校'], bio:'加州大学伯克利分校博士生、Physical Intelligence 研究员（HIL-SERL 核心作者），RLT（RL Token）第一作者，研究高效在线机器人强化学习与精准操作。', links:[['RLT 原文','https://arxiv.org/abs/2604.23073'],['RLT 研究页','https://physicalintelligence.company/research/rlt']]},
+    {id:'charles-xu', name:'Charles Xu', latin:'Charles Xu', chineseNameUnverified:true, initials:'CX', affiliations:['Physical Intelligence','加州大学伯克利分校'], bio:'加州大学伯克利分校博士生、Physical Intelligence 研究员（HIL-SERL 核心作者），RLT（RL Token）第一作者，研究高效在线机器人强化学习与精准操作。', links:[['个人主页','https://charlesxu0124.github.io/'],['RLT 原文','https://arxiv.org/abs/2604.23073'],['RLT 研究页','https://physicalintelligence.company/research/rlt']]},
     {id:'mustafa-shukor', name:'Mustafa Shukor', latin:'Mustafa Shukor', international:true, initials:'MS', affiliations:['Hugging Face','索邦大学（ISIR）'], bio:'多模态与机器人学习研究者（Hugging Face / 索邦大学 ISIR），SmolVLA 共同第一作者与核心贡献者，研究轻量高效视觉–语言–动作模型与流匹配策略。', links:[['个人主页','https://mustafashukor.github.io/'],['SmolVLA 博客','https://huggingface.co/blog/smolvla']]},
     {id:'dana-aubakirova', name:'Dana Aubakirova', latin:'Dana Aubakirova', international:true, initials:'DA', affiliations:['Hugging Face','巴黎萨克雷高师（ENS Paris-Saclay）'], bio:'Hugging Face LeRobot 团队研究者、巴黎萨克雷高师背景，SmolVLA 共同第一作者与核心贡献者，研究低成本开源机器人策略。', links:[['Hugging Face 主页','https://huggingface.co/danaaubakirova'],['SmolVLA 原文','https://arxiv.org/abs/2506.01844']]},
     {id:'francesco-capuano', name:'Francesco Capuano', latin:'Francesco Capuano', international:true, initials:'FC', affiliations:['Hugging Face','牛津大学'], bio:'Hugging Face LeRobot 核心研究者、牛津大学机器人研究所博士生，SmolVLA 共同第一作者，研究轻量 VLA 模型与异步推理栈。', links:[['个人主页','https://fracapuano.github.io/'],['SmolVLA 原文','https://arxiv.org/abs/2506.01844']]},
@@ -232,7 +238,7 @@ window.ATLAS_SEED = {
     {id:'yicheng-liu', name:'Yicheng Liu', latin:'Yicheng Liu', chineseNameUnverified:true, initials:'YL', affiliations:['清华大学交叉信息研究院','星海图（Galaxea AI）'], bio:'清华大学交叉信息研究院与星海图（Galaxea AI）研究者，参与 Fast-WAM 研究。', links:[['Fast-WAM 项目页','https://yuantianyuan01.github.io/FastWAM/'],['Fast-WAM 原文','https://arxiv.org/abs/2603.16666']]},
     {id:'hang-zhao', name:'赵行', latin:'Hang Zhao', initials:'HZ', affiliations:['清华大学交叉信息研究院','星海图（Galaxea AI）'], bio:'清华大学交叉信息研究院助理教授、博士生导师、MARS Lab 负责人，星海图（Galaxea AI）联合创始人兼首席科学家，研究多模态学习、机器人学与自动驾驶，参与 Fast-WAM。', links:[['清华大学主页','https://iiis.tsinghua.edu.cn/zh/zhaohang/'],['个人主页','https://hangzhaomit.github.io/']]},
     {id:'ziang-li', name:'Ziang Li', latin:'Ziang Li', chineseNameUnverified:true, initials:'ZL', affiliations:['武汉大学','上海创智学院'], bio:'武汉大学与上海创智学院研究者，Light-WAM 共同第一作者与代码维护者，研究高效轻量世界动作模型与机器人操作。', links:[['Light-WAM 代码仓库','https://github.com/L1ziang/Light-WAM'],['Light-WAM 原文','https://arxiv.org/abs/2606.08242']]},
-    {id:'dongzhou-cheng', name:'Dongzhou Cheng', latin:'Dongzhou Cheng', chineseNameUnverified:true, initials:'DC', affiliations:['上海创智学院','东南大学'], bio:'上海创智学院与东南大学研究者，与 Ziang Li 共同第一署名 Light-WAM，研究面向机器人操作的轻量化视频协同世界动作模型。', links:[['Light-WAM 原文','https://arxiv.org/abs/2606.08242']]},
+    {id:'dongzhou-cheng', name:'Dongzhou Cheng', latin:'Dongzhou Cheng', chineseNameUnverified:true, initials:'DC', affiliations:['上海创智学院','东南大学'], bio:'上海创智学院与东南大学研究者，与 Ziang Li 共同第一署名 Light-WAM，研究面向机器人操作的轻量化视频协同世界动作模型。', links:[['GitHub 主页','https://github.com/cheng-haha'],['Light-WAM 原文','https://arxiv.org/abs/2606.08242']]},
     {id:'yibin-wang', name:'Yibin Wang', latin:'Yibin Wang', chineseNameUnverified:true, initials:'YW', affiliations:['上海创智学院','复旦大学'], bio:'上海创智学院与复旦大学研究者，参与 Light-WAM 轻量级世界动作模型研究。', links:[['Light-WAM 原文','https://arxiv.org/abs/2606.08242']]},
     {id:'shiyue-wang', name:'Shiyue Wang', latin:'Shiyue Wang', chineseNameUnverified:true, initials:'SW', affiliations:['上海创智学院','华东师范大学'], bio:'上海创智学院与华东师范大学研究者，参与 Light-WAM 研究。', links:[['Light-WAM 原文','https://arxiv.org/abs/2606.08242']]},
     {id:'xiaoyang-xu', name:'Xiaoyang Xu', latin:'Xiaoyang Xu', chineseNameUnverified:true, initials:'XX', affiliations:['武汉大学'], bio:'武汉大学研究者，参与 Light-WAM 轻量级世界动作模型研究。', links:[['Light-WAM 原文','https://arxiv.org/abs/2606.08242']]},
@@ -257,7 +263,7 @@ window.ATLAS_SEED = {
     {id:'chen-zhao', name:'Chen Zhao', latin:'Chen Zhao', chineseNameUnverified:true, initials:'CZ', affiliations:['中国人民大学'], bio:'中国人民大学信息学院研究者，参与 JEPA-WAM 研究。', links:[['JEPA-WAM 原文','https://arxiv.org/abs/2608.09381']]},
     {id:'yang-li', name:'Yang Li', latin:'Yang Li', chineseNameUnverified:true, initials:'YL', affiliations:['中国人民大学'], bio:'中国人民大学信息学院研究者，参与 JEPA-WAM 研究。', links:[['JEPA-WAM 原文','https://arxiv.org/abs/2608.09381']]},
     {id:'yan-wang', name:'王岩', latin:'Yan Wang', initials:'YW', affiliations:['清华大学智能产业研究院（AIR）'], bio:'清华大学智能产业研究院（AIR）助理研究员/助理教授，研究生成式模型数据压缩、自动驾驶与具身智能，参与 JEPA-WAM。', links:[['个人主页','https://yanwang202199.github.io/'],['JEPA-WAM 原文','https://arxiv.org/abs/2608.09381']]},
-    {id:'cheng-chi', name:'Cheng Chi', latin:'Cheng Chi', chineseNameUnverified:true, initials:'CC', affiliations:['中国人民大学'], bio:'中国人民大学信息学院研究者，与张静共同担任 JEPA-WAM 通讯作者，研究具身智能与世界动作建模。', links:[['JEPA-WAM 项目页','https://spritewithoutice.github.io/JEPA_WAM/'],['JEPA-WAM 原文','https://arxiv.org/abs/2608.09381']]},
+    {id:'cheng-chi', name:'Cheng Chi', latin:'Cheng Chi', chineseNameUnverified:true, initials:'CC', affiliations:['中国人民大学'], bio:'中国人民大学信息学院助理教授（青年英才计划），曾任北京智源人工智能研究院研究员（主导 RoboBrain 与 RoboOS 系列工作）及智行者科技感知负责人，2020 年获中国科学院大学博士学位，研究具身智能与世界动作模型，担任 JEPA-WAM 通讯作者。', links:[['个人主页','https://chicheng123.github.io/'],['JEPA-WAM 项目页','https://spritewithoutice.github.io/JEPA_WAM/'],['JEPA-WAM 原文','https://arxiv.org/abs/2608.09381']]},
     {id:'jing-zhang', name:'张静', latin:'Jing Zhang', initials:'JZ', affiliations:['中国人民大学'], bio:'中国人民大学信息学院计算机科学与技术系教授、博士生导师，研究知识工程、大模型对齐、数据智能与具身智能，担任 JEPA-WAM 通讯作者。', links:[['个人主页','https://xiaojingzi.github.io/'],['JEPA-WAM 原文','https://arxiv.org/abs/2608.09381']]},
     {id:'liheng-ma', name:'Liheng Ma', latin:'Liheng Ma', chineseNameUnverified:true, initials:'LM', affiliations:['华为诺亚方舟实验室（蒙特利尔）','麦吉尔大学','Mila 魁北克人工智能研究所'], bio:'麦吉尔大学与 Mila 研究者、华为诺亚方舟实验室（蒙特利尔）成员，与 Rui Heng Yang 共同第一署名 Faster-WAM，研究以世界模型为中心的浅层动作专家架构。', links:[['Faster-WAM 原文','https://arxiv.org/abs/2608.02365']]},
     {id:'rui-heng-yang', name:'Rui Heng Yang', latin:'Rui Heng Yang', chineseNameUnverified:true, initials:'RY', affiliations:['华为诺亚方舟实验室（蒙特利尔）'], bio:'华为诺亚方舟实验室（蒙特利尔）研究员，与 Liheng Ma 共同第一署名 Faster-WAM。', links:[['Faster-WAM 原文','https://arxiv.org/abs/2608.02365']]},
@@ -270,13 +276,13 @@ window.ATLAS_SEED = {
     {id:'tongtong-cao', name:'Tongtong Cao', latin:'Tongtong Cao', chineseNameUnverified:true, initials:'TC', affiliations:['华为 2012 实验室基础模型部'], bio:'华为 2012 实验室基础模型部研究者，参与 Faster-WAM 研究。', links:[['Faster-WAM 原文','https://arxiv.org/abs/2608.02365']]},
     {id:'zhanguang-zhang', name:'Zhanguang Zhang', latin:'Zhanguang Zhang', chineseNameUnverified:true, initials:'ZZ', affiliations:['华为诺亚方舟实验室（蒙特利尔）'], bio:'华为诺亚方舟实验室（蒙特利尔）研究员，担任 Faster-WAM 通讯作者，研究视频世界模型与具身机器人控制。', links:[['Faster-WAM 原文','https://arxiv.org/abs/2608.02365']]},
     {id:'yingxue-zhang', name:'Yingxue Zhang', latin:'Yingxue Zhang', chineseNameUnverified:true, initials:'YZ', affiliations:['华为诺亚方舟实验室（蒙特利尔）'], bio:'华为诺亚方舟实验室（蒙特利尔）研究员，参与 Faster-WAM 世界动作模型研究。', links:[['Faster-WAM 原文','https://arxiv.org/abs/2608.02365']]},
-    {id:'yihao-wang', name:'Yihao Wang', latin:'Yihao Wang', chineseNameUnverified:true, initials:'YW', affiliations:['北京邮电大学','西湖大学','OpenHelix Team'], bio:'北京邮电大学博士生，在西湖大学实习期间与丁鹏翔共同第一署名 VLA-Adapter，研究轻量级视觉–语言–动作模型与桥接注意力策略架构。', links:[['个人主页','https://wangyh-bupt.github.io/'],['VLA-Adapter 项目页','https://vla-adapter.github.io/']]},
+    {id:'yihao-wang', name:'王艺皓', latin:'Yihao Wang', initials:'YW', affiliations:['北京邮电大学','西湖大学','OpenHelix Team'], bio:'北京邮电大学博士生，在西湖大学实习期间与丁鹏翔共同第一署名 VLA-Adapter，研究轻量级视觉–语言–动作模型与桥接注意力策略架构。', links:[['个人主页','https://wangyh-bupt.github.io/'],['VLA-Adapter 项目页','https://vla-adapter.github.io/']]},
     {id:'pengxiang-ding', name:'丁鹏翔', latin:'Pengxiang Ding', initials:'PD', affiliations:['西湖大学','浙江大学','OpenHelix Team'], bio:'浙江大学与西湖大学机器智能实验室（MiLAB）联合培养博士生、共生知行（Symbiosis Robotics）创始人兼 CEO，VLA-Adapter 共同第一作者兼项目负责人，研究视觉–语言–动作模型与人形机器人全身控制。', links:[['个人主页','https://dingpx.github.io/'],['VLA-Adapter 项目页','https://vla-adapter.github.io/']]},
     {id:'lingxiao-li', name:'Lingxiao Li', latin:'Lingxiao Li', chineseNameUnverified:true, initials:'LL', affiliations:['北京邮电大学','OpenHelix Team','网络与交换技术全国重点实验室'], bio:'北京邮电大学与 OpenHelix Team 研究者，参与 VLA-Adapter 轻量级视觉–语言–动作模型研究。', links:[['VLA-Adapter 项目页','https://vla-adapter.github.io/'],['VLA-Adapter 原文','https://arxiv.org/abs/2509.09372']]},
     {id:'can-cui', name:'Can Cui', latin:'Can Cui', chineseNameUnverified:true, initials:'CC', affiliations:['西湖大学','OpenHelix Team'], bio:'西湖大学与 OpenHelix Team 研究者，参与 VLA-Adapter 研究。', links:[['VLA-Adapter 原文','https://arxiv.org/abs/2509.09372']]},
     {id:'zirui-ge', name:'Zirui Ge', latin:'Zirui Ge', chineseNameUnverified:true, initials:'ZG', affiliations:['浙江大学','OpenHelix Team'], bio:'浙江大学与 OpenHelix Team 研究者，参与 VLA-Adapter 研究。', links:[['VLA-Adapter 原文','https://arxiv.org/abs/2509.09372']]},
     {id:'xinyang-tong', name:'Xinyang Tong', latin:'Xinyang Tong', chineseNameUnverified:true, initials:'XT', affiliations:['西湖大学','OpenHelix Team'], bio:'西湖大学与 OpenHelix Team 研究者，参与 VLA-Adapter 研究。', links:[['VLA-Adapter 原文','https://arxiv.org/abs/2509.09372']]},
-    {id:'wenxuan-song', name:'Wenxuan Song', latin:'Wenxuan Song', chineseNameUnverified:true, initials:'WS', affiliations:['OpenHelix Team','香港科技大学（广州）'], bio:'香港科技大学（广州）博士生、OpenHelix Team 核心成员，研究机器人基础模型与高效视觉–语言–动作架构，参与 VLA-Adapter。', links:[['个人主页','https://songwxuan.github.io/'],['VLA-Adapter 原文','https://arxiv.org/abs/2509.09372']]},
+    {id:'wenxuan-song', name:'宋文轩', latin:'Wenxuan Song', initials:'WS', affiliations:['OpenHelix Team','香港科技大学（广州）'], bio:'香港科技大学（广州）ROAS 学域博士生、OpenHelix Team 核心成员，研究机器人基础模型与高效视觉–语言–动作架构，参与 VLA-Adapter。', links:[['个人主页','https://songwxuan.github.io/'],['VLA-Adapter 原文','https://arxiv.org/abs/2509.09372']]},
     {id:'han-zhao', name:'Han Zhao', latin:'Han Zhao', chineseNameUnverified:true, initials:'HZ', affiliations:['西湖大学','浙江大学','OpenHelix Team'], bio:'浙江大学与西湖大学 MiLAB 博士生、OpenHelix Team 成员，研究高效多模态架构与具身智能，参与 VLA-Adapter。', links:[['VLA-Adapter 原文','https://arxiv.org/abs/2509.09372']]},
     {id:'wei-zhao', name:'Wei Zhao', latin:'Wei Zhao', chineseNameUnverified:true, initials:'WZ', affiliations:['西湖大学','OpenHelix Team'], bio:'西湖大学与 OpenHelix Team 研究者，参与 VLA-Adapter 研究。', links:[['VLA-Adapter 原文','https://arxiv.org/abs/2509.09372']]},
     {id:'pengxu-hou', name:'Pengxu Hou', latin:'Pengxu Hou', chineseNameUnverified:true, initials:'PH', affiliations:['香港科技大学（广州）'], bio:'香港科技大学（广州）研究者，参与 VLA-Adapter 研究。', links:[['VLA-Adapter 原文','https://arxiv.org/abs/2509.09372']]},
@@ -316,7 +322,7 @@ window.ATLAS_SEED = {
     {id:'abhishek-gupta', name:'Abhishek Gupta', latin:'Abhishek Gupta', international:true, initials:'AG', affiliations:['华盛顿大学'], bio:'华盛顿大学保罗·艾伦计算机科学与工程学院助理教授、WEIRD 实验室负责人，研究机器人强化学习与真机操作，担任 DSRL 共同指导。', links:[['WEIRD 实验室','https://weirdlab.cs.washington.edu/'],['DSRL 原文','https://arxiv.org/abs/2506.15799']]},
     {id:'jingwen-sun', name:'Jingwen Sun', latin:'Jingwen Sun', chineseNameUnverified:true, initials:'JS', affiliations:['中国科学技术大学','北京中关村学院'], bio:'中国科学技术大学与北京中关村学院研究者，VLA-JEPA 共同第一作者，研究基于潜空间世界模型的视觉–语言–动作预训练。', links:[['个人主页','https://ginwind.github.io/'],['VLA-JEPA 项目页','https://ginwind.github.io/VLA-JEPA/']]},
     {id:'wenyao-zhang', name:'Wenyao Zhang', latin:'Wenyao Zhang', chineseNameUnverified:true, initials:'WZ', affiliations:['上海交通大学','宁波东方理工大学'], bio:'上海交通大学与宁波东方理工大学研究者，VLA-JEPA 共同第一作者，研究具身世界动作模型与多模态表征学习。', links:[['个人主页','https://zhangwenyao1.github.io/'],['VLA-JEPA 项目页','https://ginwind.github.io/VLA-JEPA/']]},
-    {id:'zekun-qi', name:'Zekun Qi', latin:'Zekun Qi', chineseNameUnverified:true, initials:'ZQ', affiliations:['清华大学'], bio:'清华大学研究者，研究三维视觉表征、灵巧操作与具身基础模型，参与 VLA-JEPA 研究。', links:[['个人主页','https://qizekun.github.io/'],['VLA-JEPA 原文','https://arxiv.org/abs/2602.10098']]},
+    {id:'zekun-qi', name:'Zekun Qi', latin:'Zekun Qi', chineseNameUnverified:true, initials:'ZQ', affiliations:['清华大学'], bio:'清华大学交叉信息研究院博士生（师从弋力教授），现任银河通用（GalBot）全身操作技术负责人，研究全身智能、具身基础模型与三维视觉表征，参与 VLA-JEPA 研究。', links:[['个人主页','https://qizekun.github.io/'],['VLA-JEPA 原文','https://arxiv.org/abs/2602.10098']]},
     {id:'shaojie-ren', name:'Shaojie Ren', latin:'Shaojie Ren', chineseNameUnverified:true, initials:'SR', affiliations:['北京中关村学院','中国科学院大学'], bio:'北京中关村学院与中国科学院大学研究者，参与 VLA-JEPA 潜空间世界动作模型研究。', links:[['VLA-JEPA 原文','https://arxiv.org/abs/2602.10098']]},
     {id:'zezhi-liu', name:'Zezhi Liu', latin:'Zezhi Liu', chineseNameUnverified:true, initials:'ZL', affiliations:['北京中关村学院','南开大学'], bio:'北京中关村学院与南开大学研究者，参与 VLA-JEPA 研究。', links:[['VLA-JEPA 原文','https://arxiv.org/abs/2602.10098']]},
     {id:'hanxin-zhu', name:'Hanxin Zhu', latin:'Hanxin Zhu', chineseNameUnverified:true, initials:'HZ', affiliations:['中国科学技术大学'], bio:'中国科学技术大学博士生，研究智能媒体计算与具身视觉建模，参与 VLA-JEPA 研究。', links:[['VLA-JEPA 原文','https://arxiv.org/abs/2602.10098']]},
@@ -335,9 +341,9 @@ window.ATLAS_SEED = {
     {id:'linxi-fan', name:'范麟熙', latin:'Linxi "Jim" Fan', initials:'LF', affiliations:['NVIDIA'], bio:'NVIDIA 高级研究科学家、GEAR（通用具身智能体研究）实验室联合负责人，斯坦福大学博士，研究通用具身基础模型与强化学习，参与 PLD 研究。', links:[['个人主页','https://jimfan.me/'],['PLD 原文','https://arxiv.org/abs/2511.00091']]},
     {id:'guanya-shi', name:'石冠亚', latin:'Guanya Shi', initials:'GS', affiliations:['卡内基梅隆大学（CMU）'], bio:'卡内基梅隆大学（CMU）机器人研究所助理教授、LeCAR 实验室负责人，研究敏捷机器人控制、强化学习与具身智能，参与 PLD 研究。', links:[['个人主页','https://www.gshi.me/'],['PLD 原文','https://arxiv.org/abs/2511.00091']]},
     {id:'yuke-zhu', name:'朱玉可', latin:'Yuke Zhu', initials:'YZ', affiliations:['NVIDIA','德克萨斯大学奥斯汀分校'], bio:'德克萨斯大学奥斯汀分校（UT Austin）计算机科学系副教授、RPL 实验室主任、NVIDIA 杰出研究科学家兼 GEAR 实验室联合负责人，参与 PLD 研究。', links:[['个人主页','https://yukezhu.me/'],['PLD 原文','https://arxiv.org/abs/2511.00091']]},
-    {id:'haozhan-li', name:'Haozhan Li', latin:'Haozhan Li', chineseNameUnverified:true, initials:'HL', affiliations:['清华大学'], bio:'清华大学研究者，SimpleVLA-RL 共同第一作者，研究视觉–语言–动作模型的强化学习扩展框架。', links:[['GitHub 主页','https://github.com/zhan72'],['SimpleVLA-RL 代码仓库','https://github.com/PRIME-RL/SimpleVLA-RL']]},
+    {id:'haozhan-li', name:'李昊展', latin:'Haozhan Li', initials:'HL', affiliations:['清华大学'], bio:'清华大学电子工程系协同交互智能研究中心（C3I）博士生，师从周伯文教授，本科毕业于清华大学未央书院，SimpleVLA-RL 共同第一作者，研究具身智能 VLA 与大模型强化学习。', links:[['TsinghuaC3I 成员页','https://c3i.ee.tsinghua.edu.cn/zh/people/haozhan_li/'],['GitHub 主页','https://github.com/zhan72'],['SimpleVLA-RL 代码仓库','https://github.com/PRIME-RL/SimpleVLA-RL']]},
     {id:'yuxin-zuo', name:'Yuxin Zuo', latin:'Yuxin Zuo', chineseNameUnverified:true, initials:'YZ', affiliations:['清华大学'], bio:'清华大学研究者，SimpleVLA-RL 共同第一作者，研究大模型强化学习与物理智能。', links:[['GitHub 主页','https://github.com/yuxinzuo'],['SimpleVLA-RL 代码仓库','https://github.com/PRIME-RL/SimpleVLA-RL']]},
-    {id:'jiale-yu', name:'Jiale Yu', latin:'Jiale Yu', chineseNameUnverified:true, initials:'JY', affiliations:['清华大学'], bio:'清华大学研究者，SimpleVLA-RL 共同第一作者，研究机器人强化学习与长时程操作规划。', links:[['SimpleVLA-RL 原文','https://arxiv.org/abs/2509.09674']]},
+    {id:'jiale-yu', name:'於家乐', latin:'Jiale Yu', initials:'JY', affiliations:['清华大学'], bio:'清华大学电子工程系协同交互智能研究中心（C3I）博士生，SimpleVLA-RL 共同第一作者，研究机器人强化学习与长时程操作规划。', links:[['TsinghuaC3I 成员页','https://c3i.ee.tsinghua.edu.cn/zh/people/jiale_yu/'],['SimpleVLA-RL 原文','https://arxiv.org/abs/2509.09674']]},
     {id:'yuhao-zhang', name:'Yuhao Zhang', latin:'Yuhao Zhang', chineseNameUnverified:true, initials:'YZ', affiliations:['上海交通大学'], bio:'上海交通大学研究者，SimpleVLA-RL 共同第一作者，研究具身强化学习与机器人操作。', links:[['SimpleVLA-RL 原文','https://arxiv.org/abs/2509.09674']]},
     {id:'zhaohui-yang', name:'Zhaohui Yang', latin:'Zhaohui Yang', chineseNameUnverified:true, initials:'ZY', affiliations:['上海交通大学'], bio:'上海交通大学研究者，参与 SimpleVLA-RL 研究。', links:[['SimpleVLA-RL 原文','https://arxiv.org/abs/2509.09674']]},
     {id:'kaiyan-zhang', name:'张开颜', latin:'Kaiyan Zhang', initials:'KZ', affiliations:['清华大学'], bio:'清华大学博士生，研究大语言模型强化学习、推理对齐与具身智能，参与 SimpleVLA-RL 研究。', links:[['个人主页','https://iseesaw.github.io/'],['SimpleVLA-RL 原文','https://arxiv.org/abs/2509.09674']]},
@@ -349,7 +355,7 @@ window.ATLAS_SEED = {
     {id:'dingxiang-luo', name:'Dingxiang Luo', latin:'Dingxiang Luo', chineseNameUnverified:true, initials:'DL', affiliations:['上海交通大学'], bio:'上海交通大学研究者，参与 SimpleVLA-RL 研究。', links:[['SimpleVLA-RL 原文','https://arxiv.org/abs/2509.09674']]},
     {id:'yuchen-fan', name:'Yuchen Fan', latin:'Yuchen Fan', chineseNameUnverified:true, initials:'YF', affiliations:['上海交通大学'], bio:'上海交通大学研究者，参与 SimpleVLA-RL 研究。', links:[['SimpleVLA-RL 原文','https://arxiv.org/abs/2509.09674']]},
     {id:'youbang-sun', name:'Youbang Sun', latin:'Youbang Sun', chineseNameUnverified:true, initials:'YS', affiliations:['清华大学'], bio:'清华大学研究者，参与 SimpleVLA-RL 研究。', links:[['SimpleVLA-RL 原文','https://arxiv.org/abs/2509.09674']]},
-    {id:'jia-zeng', name:'Jia Zeng', latin:'Jia Zeng', chineseNameUnverified:true, initials:'JZ', affiliations:['上海人工智能实验室'], bio:'上海人工智能实验室具身智能研究者（上海交通大学机器人研究所博士），研究视觉–语言–动作模型与仿真数据合成，参与 SimpleVLA-RL。', links:[['个人主页','https://zeng-jia.github.io/'],['SimpleVLA-RL 原文','https://arxiv.org/abs/2509.09674']]},
+    {id:'jia-zeng', name:'Jia Zeng', latin:'Jia Zeng', chineseNameUnverified:true, initials:'JZ', affiliations:['京东未来学院（原京东探索研究院）','上海人工智能实验室'], bio:'京东未来学院研究科学家，曾任上海人工智能实验室具身智能研究员，上海交通大学机器人研究所博士，研究视觉–语言–动作模型与统一世界动作模型，参与 SimpleVLA-RL。', links:[['个人主页','https://zeng-jia.github.io/'],['SimpleVLA-RL 原文','https://arxiv.org/abs/2509.09674']]},
     {id:'jiangmiao-pang', name:'庞江淼', latin:'Jiangmiao Pang', initials:'JP', affiliations:['上海人工智能实验室'], bio:'上海人工智能实验室青年科学家、具身智能中心负责人，OpenMMLab 核心发起人之一，研究三维感知、具身多模态大模型与机器人控制，参与 SimpleVLA-RL。', links:[['个人主页','https://oceanpang.github.io/'],['SimpleVLA-RL 原文','https://arxiv.org/abs/2509.09674']]},
     {id:'shanghang-zhang', name:'仉尚航', latin:'Shanghang Zhang', initials:'SZ', affiliations:['北京大学'], bio:'北京大学计算机学院长聘系列助理教授、研究员、博士生导师，研究开放世界泛化机器学习、多模态大模型与具身智能，参与 SimpleVLA-RL。', links:[['PKU HMI Lab','https://pkuhmi.com/'],['SimpleVLA-RL 原文','https://arxiv.org/abs/2509.09674']]},
     {id:'yu-wang', name:'汪玉', latin:'Yu Wang', initials:'YW', affiliations:['清华大学'], bio:'清华大学电子工程系长聘教授、IEEE Fellow，研究智能芯片、高能效深度学习软硬件协同优化与具身计算系统，参与 SimpleVLA-RL。', links:[['清华教师主页','https://web.ee.tsinghua.edu.cn/wangyu/zh_CN/index.htm'],['SimpleVLA-RL 原文','https://arxiv.org/abs/2509.09674']]},
@@ -440,7 +446,7 @@ window.ATLAS_SEED = {
     year:2024, color:'#b8883b', url:'https://arxiv.org/abs/2406.09246', project:'https://openvla.github.io/', roleSource:'https://arxiv.org/html/2406.09246v1', venue:'CoRL 2024',
     members:[
       {id:'moo-jin-kim',role:'共同第一作者'},
-      {id:'karl-pertsch',role:'共同第一作者'},
+      {id:'karl-pertsch',role:'共同第一作者',affiliations:['斯坦福大学','加州大学伯克利分校']},
       {id:'siddharth-karamcheti',role:'共同第一作者'},
       {id:'ted-xiao',role:'合著作者'},
       {id:'ashwin-balakrishna',role:'合著作者'},
@@ -449,14 +455,14 @@ window.ATLAS_SEED = {
       {id:'ethan-foster',role:'合著作者'},
       {id:'grace-lam',role:'合著作者'},
       {id:'pannag-sanketi',role:'合著作者'},
-      {id:'quan-vuong',role:'合著作者'},
+      {id:'quan-vuong',role:'合著作者',affiliations:['Physical Intelligence','Google DeepMind']},
       {id:'thomas-kollar',role:'合著作者'},
       {id:'benjamin-burchfiel',role:'合著作者'},
       {id:'russ-tedrake',role:'合著作者'},
       {id:'dorsa-sadigh',role:'合著作者'},
-      {id:'sergey-levine',role:'合著作者'},
+      {id:'sergey-levine',role:'合著作者',affiliations:['加州大学伯克利分校']},
       {id:'percy-liang',role:'合著作者'},
-      {id:'chelsea-finn',role:'合著作者'}
+      {id:'chelsea-finn',role:'合著作者',affiliations:['斯坦福大学']}
     ]
   }, {
     id:'openvla-oft', short:'OpenVLA-OFT', title:'OpenVLA-OFT：优化速度与成功率的视觉–语言–动作模型微调方法', original:'Fine-Tuning Vision-Language-Action Models: Optimizing Speed and Success',
@@ -470,11 +476,11 @@ window.ATLAS_SEED = {
     id:'pi0', short:'π0', title:'π0：面向通用机器人控制的视觉–语言–动作流模型', original:'π0: A Vision-Language-Action Flow Model for General Robot Control',
     year:2024, color:'#c47a47', bylineOrder:'alphabetical', url:'https://arxiv.org/abs/2410.24164', project:'https://www.physicalintelligence.company/blog/pi0', roleSource:'https://arxiv.org/abs/2410.24164', venue:'RSS 2025',
     members:[
-      {id:'kevin-black',role:'合著作者'},{id:'noah-brown',role:'合著作者'},{id:'danny-driess',role:'合著作者'},{id:'adnan-esmail',role:'合著作者'},
+      {id:'kevin-black',role:'合著作者',affiliations:['Physical Intelligence']},{id:'noah-brown',role:'合著作者'},{id:'danny-driess',role:'合著作者'},{id:'adnan-esmail',role:'合著作者'},
       {id:'michael-equi',role:'合著作者'},{id:'chelsea-finn',role:'合著作者',affiliations:['Physical Intelligence']},{id:'niccolo-fusai',role:'合著作者'},{id:'lachy-groom',role:'合著作者'},
       {id:'karol-hausman',role:'合著作者'},{id:'brian-ichter',role:'合著作者'},{id:'szymon-jakubczak',role:'合著作者'},{id:'tim-jones',role:'合著作者'},
       {id:'liyiming-ke',role:'合著作者'},{id:'sergey-levine',role:'合著作者',affiliations:['Physical Intelligence']},{id:'adrian-li-bell',role:'合著作者'},{id:'mohith-mothukuri',role:'合著作者'},
-      {id:'suraj-nair',role:'合著作者',affiliations:['Physical Intelligence']},{id:'karl-pertsch',role:'合著作者',affiliations:['Physical Intelligence']},{id:'lucy-xiaoyang-shi',role:'合著作者'},{id:'james-tanner',role:'合著作者'},
+      {id:'suraj-nair',role:'合著作者',affiliations:['Physical Intelligence']},{id:'karl-pertsch',role:'合著作者',affiliations:['Physical Intelligence']},{id:'lucy-xiaoyang-shi',role:'合著作者',affiliations:['Physical Intelligence']},{id:'james-tanner',role:'合著作者'},
       {id:'quan-vuong',role:'合著作者',affiliations:['Physical Intelligence']},{id:'anna-walling',role:'合著作者'},{id:'haohuan-wang',role:'合著作者'},{id:'ury-zhilinsky',role:'合著作者'}
     ]
   }, {
@@ -482,7 +488,7 @@ window.ATLAS_SEED = {
     year:2025, color:'#3d948a', url:'https://arxiv.org/abs/2501.09747', project:'https://www.physicalintelligence.company/research/fast', roleSource:'https://arxiv.org/abs/2501.09747', venue:'RSS 2025',
     members:[
       {id:'karl-pertsch',role:'第一作者',affiliations:['Physical Intelligence','加州大学伯克利分校','斯坦福大学']},
-      {id:'kyle-stachowicz',role:'合著作者'},
+      {id:'kyle-stachowicz',role:'合著作者',affiliations:['加州大学伯克利分校']},
       {id:'brian-ichter',role:'合著作者'},
       {id:'danny-driess',role:'合著作者'},
       {id:'suraj-nair',role:'合著作者',affiliations:['Physical Intelligence']},
@@ -495,14 +501,14 @@ window.ATLAS_SEED = {
     id:'pi0-5', short:'π0.5', title:'π0.5：具备开放世界泛化能力的视觉–语言–动作模型', original:'π0.5: a Vision-Language-Action Model with Open-World Generalization',
     year:2025, color:'#7a68bd', bylineOrder:'alphabetical', url:'https://arxiv.org/abs/2504.16054', project:'https://www.physicalintelligence.company/blog/pi05', roleSource:'https://arxiv.org/abs/2504.16054', venue:'CoRL 2025 · Oral',
     members:[
-      {id:'kevin-black',role:'合著作者'},{id:'noah-brown',role:'合著作者'},{id:'james-darpinian',role:'合著作者'},{id:'karan-dhabalia',role:'合著作者'},
+      {id:'kevin-black',role:'合著作者',affiliations:['Physical Intelligence']},{id:'noah-brown',role:'合著作者'},{id:'james-darpinian',role:'合著作者'},{id:'karan-dhabalia',role:'合著作者'},
       {id:'danny-driess',role:'合著作者'},{id:'adnan-esmail',role:'合著作者'},{id:'michael-equi',role:'合著作者'},{id:'chelsea-finn',role:'合著作者',affiliations:['Physical Intelligence']},
       {id:'niccolo-fusai',role:'合著作者'},{id:'manuel-galliker',role:'合著作者'},{id:'dibya-ghosh',role:'合著作者'},{id:'lachy-groom',role:'合著作者'},
       {id:'karol-hausman',role:'合著作者'},{id:'brian-ichter',role:'合著作者'},{id:'szymon-jakubczak',role:'合著作者'},{id:'tim-jones',role:'合著作者'},
       {id:'liyiming-ke',role:'合著作者'},{id:'devin-leblanc',role:'合著作者'},{id:'sergey-levine',role:'合著作者',affiliations:['Physical Intelligence']},{id:'adrian-li-bell',role:'合著作者'},
       {id:'mohith-mothukuri',role:'合著作者'},{id:'suraj-nair',role:'合著作者',affiliations:['Physical Intelligence']},{id:'karl-pertsch',role:'合著作者',affiliations:['Physical Intelligence']},{id:'allen-z-ren',role:'合著作者'},
-      {id:'lucy-xiaoyang-shi',role:'合著作者'},{id:'laura-smith',role:'合著作者'},{id:'jost-tobias-springenberg',role:'合著作者'},{id:'kyle-stachowicz',role:'合著作者'},
-      {id:'james-tanner',role:'合著作者'},{id:'quan-vuong',role:'合著作者',affiliations:['Physical Intelligence']},{id:'homer-walke',role:'合著作者'},{id:'anna-walling',role:'合著作者'},
+      {id:'lucy-xiaoyang-shi',role:'合著作者',affiliations:['Physical Intelligence']},{id:'laura-smith',role:'合著作者'},{id:'jost-tobias-springenberg',role:'合著作者'},{id:'kyle-stachowicz',role:'合著作者',affiliations:['Physical Intelligence']},
+      {id:'james-tanner',role:'合著作者'},{id:'quan-vuong',role:'合著作者',affiliations:['Physical Intelligence']},{id:'homer-walke',role:'合著作者',affiliations:['Physical Intelligence']},{id:'anna-walling',role:'合著作者'},
       {id:'haohuan-wang',role:'合著作者'},{id:'lili-yu',role:'合著作者'},{id:'ury-zhilinsky',role:'合著作者'}
     ]
   }, {
@@ -516,9 +522,9 @@ window.ATLAS_SEED = {
       {id:'adrian-li-bell',role:'合著作者'},
       {id:'karl-pertsch',role:'合著作者',affiliations:['Physical Intelligence']},
       {id:'allen-z-ren',role:'合著作者'},
-      {id:'homer-walke',role:'合著作者'},
+      {id:'homer-walke',role:'合著作者',affiliations:['Physical Intelligence']},
       {id:'quan-vuong',role:'合著作者',affiliations:['Physical Intelligence']},
-      {id:'lucy-xiaoyang-shi',role:'合著作者'},
+      {id:'lucy-xiaoyang-shi',role:'合著作者',affiliations:['Physical Intelligence']},
       {id:'sergey-levine',role:'合著作者',affiliations:['Physical Intelligence']}
     ]
   }, {
@@ -531,9 +537,9 @@ window.ATLAS_SEED = {
     ]
   }, {
     id:'pi0-6-star', short:'π0.6*', title:'π0.6*：从经验与纠偏中持续学习的视觉–语言–动作模型', original:'π0.6*: a VLA That Learns From Experience',
-    year:2025, color:'#b85d8a', bylineOrder:'alphabetical', url:'https://arxiv.org/abs/2511.14759', project:'https://www.physicalintelligence.company/blog/pistar06', roleSource:'https://arxiv.org/abs/2511.14759', venue:'arXiv',
+    year:2025, color:'#b85d8a', bylineOrder:'alphabetical', url:'https://arxiv.org/abs/2511.14759', project:'https://www.physicalintelligence.company/blog/pistar06', roleSource:'https://arxiv.org/abs/2511.14759', venue:'RSS 2026',
     members:[
-      {id:'ali-amin',role:'合著作者'},{id:'raichelle-aniceto',role:'合著作者'},{id:'ashwin-balakrishna',role:'合著作者',affiliations:['Physical Intelligence']},{id:'kevin-black',role:'合著作者'},
+      {id:'ali-amin',role:'合著作者'},{id:'raichelle-aniceto',role:'合著作者'},{id:'ashwin-balakrishna',role:'合著作者',affiliations:['Physical Intelligence']},{id:'kevin-black',role:'合著作者',affiliations:['Physical Intelligence']},
       {id:'ken-conley',role:'合著作者'},{id:'grace-connors',role:'合著作者'},{id:'james-darpinian',role:'合著作者'},{id:'karan-dhabalia',role:'合著作者'},
       {id:'jared-dicarlo',role:'合著作者'},{id:'danny-driess',role:'合著作者'},{id:'michael-equi',role:'合著作者'},{id:'adnan-esmail',role:'合著作者'},
       {id:'yunhao-fang',role:'合著作者'},{id:'chelsea-finn',role:'合著作者',affiliations:['Physical Intelligence']},{id:'catherine-glossop',role:'合著作者'},{id:'thomas-godden',role:'合著作者'},
@@ -542,17 +548,17 @@ window.ATLAS_SEED = {
       {id:'tim-jones',role:'合著作者'},{id:'ben-katz',role:'合著作者'},{id:'liyiming-ke',role:'合著作者'},{id:'chandra-kuchi',role:'合著作者'},
       {id:'marinda-lamb',role:'合著作者'},{id:'devin-leblanc',role:'合著作者'},{id:'sergey-levine',role:'合著作者',affiliations:['Physical Intelligence']},{id:'adrian-li-bell',role:'合著作者'},
       {id:'yao-lu',role:'合著作者',affiliations:['Physical Intelligence']},{id:'vishnu-mano',role:'合著作者'},{id:'mohith-mothukuri',role:'合著作者'},{id:'suraj-nair',role:'合著作者',affiliations:['Physical Intelligence']},
-      {id:'karl-pertsch',role:'合著作者',affiliations:['Physical Intelligence']},{id:'allen-z-ren',role:'合著作者'},{id:'charvi-sharma',role:'合著作者'},{id:'lucy-xiaoyang-shi',role:'合著作者'},
-      {id:'laura-smith',role:'合著作者'},{id:'jost-tobias-springenberg',role:'合著作者'},{id:'kyle-stachowicz',role:'合著作者'},{id:'will-stoeckle',role:'合著作者'},
+      {id:'karl-pertsch',role:'合著作者',affiliations:['Physical Intelligence']},{id:'allen-z-ren',role:'合著作者'},{id:'charvi-sharma',role:'合著作者'},{id:'lucy-xiaoyang-shi',role:'合著作者',affiliations:['Physical Intelligence']},
+      {id:'laura-smith',role:'合著作者'},{id:'jost-tobias-springenberg',role:'合著作者'},{id:'kyle-stachowicz',role:'合著作者',affiliations:['Physical Intelligence']},{id:'will-stoeckle',role:'合著作者'},
       {id:'alex-swerdlow',role:'合著作者'},{id:'james-tanner',role:'合著作者'},{id:'marcel-torne',role:'合著作者'},{id:'quan-vuong',role:'合著作者',affiliations:['Physical Intelligence']},
       {id:'anna-walling',role:'合著作者'},{id:'haohuan-wang',role:'合著作者'},{id:'blake-williams',role:'合著作者'},{id:'sukwon-yoo',role:'合著作者'},
-      {id:'lili-yu',role:'合著作者'},{id:'ury-zhilinsky',role:'合著作者'},{id:'zhiyuan-zhou',role:'合著作者'}
+      {id:'lili-yu',role:'合著作者'},{id:'ury-zhilinsky',role:'合著作者'},{id:'zhiyuan-zhou',role:'合著作者',affiliations:['Physical Intelligence']}
     ]
   }, {
     id:'rlt', short:'RLT', title:'RLT：基于视觉–语言–动作模型的高效在线强化学习精准操作', original:'RL Token: Bootstrapping Online RL with Vision-Language-Action Models (Precise Manipulation with Efficient Online RL)',
-    year:2026, color:'#9e8842', url:'https://arxiv.org/abs/2604.23073', project:'https://physicalintelligence.company/research/rlt', roleSource:'https://arxiv.org/abs/2604.23073', venue:'arXiv',
+    year:2026, color:'#9e8842', url:'https://arxiv.org/abs/2604.23073', project:'https://physicalintelligence.company/research/rlt', roleSource:'https://arxiv.org/abs/2604.23073', venue:'CoRL 2026 · Oral',
     members:[
-      {id:'charles-xu',role:'第一作者'},
+      {id:'charles-xu',role:'第一作者',affiliations:['Physical Intelligence']},
       {id:'jost-tobias-springenberg',role:'合著作者'},
       {id:'michael-equi',role:'合著作者'},
       {id:'ali-amin',role:'合著作者'},
@@ -649,7 +655,7 @@ window.ATLAS_SEED = {
     ]
   }, {
     id:'faster-wam', short:'Faster-WAM', title:'Faster-WAM：世界动作模型需要深层动作模块吗？', original:'Faster-WAM: Do World Action Models Need Deep Action Modules?',
-    year:2026, color:'#c46868', url:'https://arxiv.org/abs/2608.02365', roleSource:'https://arxiv.org/html/2608.02365v1', venue:'arXiv',
+    year:2026, color:'#c46868', url:'https://arxiv.org/abs/2608.02365', project:'https://teamfasterwam.github.io/Faster-WAM/', roleSource:'https://arxiv.org/html/2608.02365v1', venue:'arXiv',
     members:[
       {id:'liheng-ma',role:'共同第一作者'},
       {id:'rui-heng-yang',role:'共同第一作者'},
@@ -772,7 +778,7 @@ window.ATLAS_SEED = {
       {id:'dingxiang-luo',role:'合著作者'},
       {id:'yuchen-fan',role:'合著作者'},
       {id:'youbang-sun',role:'合著作者'},
-      {id:'jia-zeng',role:'合著作者'},
+      {id:'jia-zeng',role:'合著作者',affiliations:['上海人工智能实验室']},
       {id:'jiangmiao-pang',role:'合著作者'},
       {id:'shanghang-zhang',role:'合著作者'},
       {id:'yu-wang',role:'合著作者'},
